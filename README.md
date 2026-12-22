@@ -46,13 +46,13 @@ AI/ML Engineer and AI Team Lead building production ML systems across **large la
   <tr>
     <td valign="top" width="33%">
       <b><a href="#large-language-models">Large Language Models</a></b><br/>
-      Multimodal &amp; Applied LLM<br/>
-      Turkish NLP
+      Applied LLM Tooling<br/>
+      Turkish NLP Data
     </td>
     <td valign="top" width="33%">
       <b><a href="#rag--agentic-systems">RAG &amp; Agentic Systems</a></b><br/>
       Retrieval-Augmented Generation<br/>
-      Agentic Tooling
+      Agentic Tooling (MCP)
     </td>
     <td valign="top" width="33%">
       <b><a href="#quantum-machine-learning">Quantum Machine Learning</a></b><br/>
@@ -78,18 +78,14 @@ AI/ML Engineer and AI Team Lead building production ML systems across **large la
   </tr>
   <tr>
     <td valign="top">
-      <b><a href="#applied--medical-ai">Applied &amp; Medical AI</a></b><br/>
-      Biomedical Signals<br/>
-      Energy Forecasting
-    </td>
-    <td valign="top">
       <b><a href="#engineering--tooling">Engineering &amp; Tooling</a></b><br/>
-      Automation &amp; Foundations
+      Research &amp; HPC Tooling
     </td>
     <td valign="top">
       <b><a href="#technical-writing">Technical Writing</a></b><br/>
       Articles &amp; Notes
     </td>
+    <td valign="top"></td>
   </tr>
 </table>
 
@@ -101,8 +97,9 @@ AI/ML Engineer and AI Team Lead building production ML systems across **large la
 
 | Focus | Project | Description |
 | :-- | :-- | :-- |
-| Multimodal &amp; Applied LLM | **[Vision Assistant](https://github.com/RsGoksel/Canik_OzdemirBayraktar_Vision)** | AI-powered visual assistant for the visually impaired — multimodal reasoning over live scenes (FastAPI + Gemini) |
-| Turkish NLP | **[HeisenMech_TDD_2024](https://github.com/RsGoksel/HeisenMech_TDD_2024)** | Turkish natural-language processing hackathon project (#Acıkhack2024TDDİ) |
+| Applied LLM Tooling | **[EVREN Playground](https://github.com/RsGoksel/evren-playground)** | Browser app and [VS Code extension](https://marketplace.visualstudio.com/items?itemName=KadirGkselGndz.evren-playground) for Türkiye's EVREN models — chat, side-by-side model comparison, OCR and speech, live cost and quota tracking |
+| Turkish NLP Data | **[turkish-data-atlas](https://github.com/RsGoksel/turkish-data-atlas)** | Verified index of Turkish speech, vision and text datasets — sizes measured, licences stated, multilingual corpora flagged |
+| Turkish NLP Data | **[turkish-academic-corpus-harvester](https://github.com/RsGoksel/turkish-academic-corpus-harvester)** | Distributed, polite harvester for Turkish university open-access repositories, building academic corpora for LLM continued pre-training |
 
 ---
 
@@ -110,9 +107,9 @@ AI/ML Engineer and AI Team Lead building production ML systems across **large la
 
 | Focus | Project | Description |
 | :-- | :-- | :-- |
-| Retrieval-Augmented Generation | **[Turkish-LLM-RAG](https://github.com/RsGoksel/Turkish-LLM-RAG)** | Local RAG library for Turkish — Mursit-Large-TR-Retrieval embedder with Trendyol-LLM-8B-T1 |
-| Retrieval-Augmented Generation | **[Turkish-RAG](https://github.com/RsGoksel/Turkish-RAG)** | Lightweight, open-source retrieval library for Turkish text |
-| Agentic Tooling | **[MechCP](https://github.com/RsGoksel/MechCP)** | Hardened MCP server for real-browser automation — CDP-level control, dynamic Python hooks, AST-sandboxed |
+| Retrieval-Augmented Generation | **[hubeyb-rag](https://github.com/RsGoksel/hubeyb-rag)** | Source-citing Q&amp;A over 133 short-video transcripts — faster-whisper transcription, bge-m3/BM25 hybrid retrieval and a reranker |
+| Agentic Tooling | **[Yargitay-MCP](https://github.com/RsGoksel/Yargitay-MCP)** | Search and collection of Turkish Court of Cassation decisions — web interface and MCP server |
+| Agentic Tooling | **[Deep_Research_Pipeline](https://github.com/RsGoksel/Deep_Research_Pipeline)** | Local-first deep-research system with Claude Code as the planner and automatic failover across search and fetch providers |
 
 ---
 
@@ -130,9 +127,8 @@ AI/ML Engineer and AI Team Lead building production ML systems across **large la
 | Focus | Project | Description |
 | :-- | :-- | :-- |
 | Real-Time Object Detection | **[Cpp-Object-Detection-Yolov5-OpenCV](https://github.com/RsGoksel/Cpp-Object-Detection-Yolov5-OpenCV)** | Real-time YOLOv5 inference engine in C++ via ONNX Runtime — 60+ FPS on edge devices |
-| Real-Time Object Detection | **[BUARC-HydroHead](https://github.com/RsGoksel/BUARC-HydroHead)** | TEKNOFEST 2026 AUV — NSGA-II control optimization and a YOLOv12 underwater-adaptive detection head |
 | Super-Resolution &amp; Medical Imaging | **[G_ESRGAN](https://github.com/RsGoksel/G_ESRGAN)** | Enhanced ESRGAN for 4× image and video super-resolution |
-| Super-Resolution &amp; Medical Imaging | **[Breast-Tissue-Cropper-Tools](https://github.com/RsGoksel/Breast-Tissue-Cropper-Tools)** | Medical imaging pipeline for automated mammogram tissue segmentation |
+| Super-Resolution &amp; Medical Imaging | **[AI-driven-Healthcare](https://github.com/RsGoksel/AI-driven-Healthcare)** | Abdominal CT multi-disease detection (TEKNOFEST 2022), mammography abnormality detection (TEKNOFEST 2023) and papilledema radiomics classification |
 
 ---
 
@@ -159,22 +155,14 @@ AI/ML Engineer and AI Team Lead building production ML systems across **large la
 
 ---
 
-## Applied & Medical AI
-
-| Focus | Project | Description |
-| :-- | :-- | :-- |
-| Biomedical Signals | **[EEG-Alzheimer-Detection](https://github.com/RsGoksel/EEG-Alzheimer-Detection)** | Deep learning for Alzheimer's detection from resting-state EEG — 90.77% subject-level LOOCV on OpenNeuro ds004504 |
-| Energy Forecasting | **[refit-energy-forecasting](https://github.com/RsGoksel/refit-energy-forecasting)** | ARIMA, LSTM, and Prophet comparison for household energy forecasting on the REFIT dataset |
-
----
-
 ## Engineering & Tooling
 
 | Project | Description |
 | :-- | :-- |
-| **[N8N_Workflows](https://github.com/RsGoksel/N8N_Workflows)** | Production-ready n8n workflows with one-script installers |
-| **[Data-Structures-Cpp](https://github.com/RsGoksel/Data-Structures-Cpp)** | Foundational C++ data structures with complexity analysis |
 | **[academic-portfolio](https://github.com/RsGoksel/academic-portfolio)** | Code, figures, and materials accompanying publications and preprints |
+| **[ITU_UHEM_Setup](https://github.com/RsGoksel/ITU_UHEM_Setup)** | Turkish guide and helper tools for İTÜ UHEM HPC access and Slurm jobs |
+| **[makale-indirici](https://github.com/RsGoksel/makale-indirici)** | Bulk PDF downloader for academic publications listed in Excel/CSV, via institutional access |
+| **[Youtube](https://github.com/RsGoksel/Youtube)** | Code behind the videos on my YouTube channel |
 
 ---
 
